@@ -13,7 +13,7 @@ excerpt: >-
   le calibrage. Taille du groupe, fréquence, durée, engagement dans le temps —
   voici les repères qui font qu'un groupe d'analyse des pratiques tient
   vraiment.
-publishedAt: '2026-12-14'
+publishedAt: '2026-12-21'
 coverImage: /blog/calibrer-gapp-taille-groupe-rythme-duree/cover.jpg
 coverImageAlt: >-
   Groupe de huit soignants assis en cercle pendant une séance d'analyse des
@@ -33,7 +33,7 @@ Je ne vous parle pas de théorie de l'intervention. Je vous parle de ce que je v
 
 ## D'abord, le rappel : un GAPP, ce n'est pas une réunion
 
-Un groupe d'analyse des pratiques professionnelles, c'est un espace régulier où une équipe soignante travaille **ce qui s'est réellement passé** dans une situation de soin : ce qui a coincé, ce qui a remué, ce qu'on n'arrive pas à poser ailleurs. Un professionnel extérieur anime, tient le cadre, et garantit que personne ne repart avec un procès-verbal.
+Un groupe d'analyse des pratiques professionnelles, c'est un espace régulier où une équipe travaille **une situation professionnelle qui l'a interpellée ou mise en difficulté** : ce qui a coincé, ce qui a remué, ce qu'on n'arrive pas à poser ailleurs. Ce n'est pas forcément une situation clinique : ça peut être une tension dans l'équipe, une décision mal comprise, une demande de famille, un désaccord sur une manière de faire. Un professionnel extérieur anime, tient le cadre, et garantit que personne ne repart avec un procès-verbal.
 
 Ce n'est ni une réunion de service, ni un débriefing à chaud, ni une évaluation. Et ce n'est pas un soin. C'est un lieu de réflexion sur le métier. Si vous voulez le détail de ce que ça vise, j'en parle sur la page [GAPP – analyse des pratiques professionnelles](/gapp-analyse-pratiques-professionnelles).
 
@@ -49,7 +49,7 @@ Un point qui fâche souvent : faut-il mélanger les métiers ? Un groupe IDE/AS 
 
 Trop rapproché (toutes les deux semaines), le groupe s'essouffle et les plannings ne suivent pas. Trop espacé (deux fois par an), il n'y a plus de continuité : chaque séance redémarre de zéro, on repasse 20 minutes à réinstaller la confiance.
 
-**Une séance toutes les 6 à 8 semaines**, c'est le rythme qui permet à un groupe de se souvenir de lui-même. On peut dire « la dernière fois, on avait parlé de... ». C'est exactement ce fil-là qui fait le travail.
+**Une séance toutes les 6 à 8 semaines**, c'est le rythme qui permet à un groupe de se souvenir de lui-même. On peut dire « la dernière fois, on avait parlé de… ». C'est exactement ce fil-là qui fait le travail.
 
 ## La durée : 1h30, pas une pause méridienne
 
