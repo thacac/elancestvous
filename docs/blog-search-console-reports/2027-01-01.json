@@ -1,0 +1,396 @@
+{
+  "generatedAt": "2027-01-01T08:09:17.380Z",
+  "rangeDays": 90,
+  "siteUrl": "sc-domain:elancestvous.fr",
+  "articles": [
+    {
+      "slug": "presenter-gapp-equipe-lever-resistances-premiere-seance",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse des pratiques",
+        "équipes soignantes",
+        "cadres de santé",
+        "QVCT"
+      ],
+      "publishedAt": "2026-12-28",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 6,
+      "topQueries": [],
+      "diagnostics": [],
+      "delta": null
+    },
+    {
+      "slug": "calibrer-gapp-taille-groupe-rythme-duree",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse de pratiques",
+        "équipes soignantes",
+        "cadres de santé",
+        "QVCT"
+      ],
+      "publishedAt": "2026-12-21",
+      "clicks": 0,
+      "impressions": 0,
+      "position": 0,
+      "topQueries": [],
+      "diagnostics": [
+        "ZERO_IMPRESSIONS"
+      ],
+      "delta": null
+    },
+    {
+      "slug": "cadre-gapp-7-regles-equipe-soignante-ose-parler",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse des pratiques",
+        "soignants",
+        "équipes de soin",
+        "prévention RPS",
+        "Occitanie"
+      ],
+      "publishedAt": "2026-12-07",
+      "clicks": 0,
+      "impressions": 0,
+      "position": 0,
+      "topQueries": [],
+      "diagnostics": [
+        "ZERO_IMPRESSIONS"
+      ],
+      "delta": null
+    },
+    {
+      "slug": "gapp-definition-utilite-quand-mettre-en-place",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse des pratiques",
+        "soignants",
+        "QVCT",
+        "prévention",
+        "Occitanie"
+      ],
+      "publishedAt": "2026-11-30",
+      "clicks": 1,
+      "impressions": 65,
+      "position": 7.384615384615385,
+      "topQueries": [
+        {
+          "query": "gapp définition",
+          "clicks": 0,
+          "impressions": 22,
+          "ctr": 0,
+          "position": 8.454545454545453
+        },
+        {
+          "query": "gapp",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 19.5
+        }
+      ],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 1,
+        "impressions": 65,
+        "position": 7.384615384615385
+      }
+    },
+    {
+      "slug": "analyse-pratiques-professionnelles-ce-qui-se-passe-en-seance-gapp",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse de pratiques",
+        "équipes soignantes",
+        "QVCT",
+        "prévention RPS"
+      ],
+      "publishedAt": "2026-11-23",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 22.125,
+      "topQueries": [
+        {
+          "query": "analyse de pratique professionnelles gap",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 3.5454545454545454
+        },
+        {
+          "query": "analyse de pratiques professionnelles toulouse",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 51.111111111111114
+        },
+        {
+          "query": "analyse de pratique professionnelles fuveau",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 6
+        },
+        {
+          "query": "analyse de pratique professionnelles toulouse",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 45.2
+        },
+        {
+          "query": "analyse des pratiques coaching",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 29.5
+        }
+      ],
+      "diagnostics": [],
+      "delta": {
+        "clicks": 0,
+        "impressions": 40,
+        "position": 22.125
+      }
+    },
+    {
+      "slug": "plan-formation-rps-4-questions-avant-devis",
+      "pillar": "C",
+      "tags": [
+        "formation RPS",
+        "QVCT",
+        "plan de formation",
+        "établissements de santé",
+        "cadres de santé"
+      ],
+      "publishedAt": "2026-11-06",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 9,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 0
+      }
+    },
+    {
+      "slug": "je-n-en-peux-plus-72-heures-apres-alerte-soignant",
+      "pillar": "C",
+      "tags": [
+        "épuisement professionnel",
+        "obligation de sécurité",
+        "alerte individuelle",
+        "prévention",
+        "soignants",
+        "management de proximité"
+      ],
+      "publishedAt": "2026-10-05",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11.5,
+      "topQueries": [],
+      "diagnostics": [],
+      "delta": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": -1.5
+      }
+    },
+    {
+      "slug": "apres-formation-rps-six-semaines-ancrage-service-de-soins",
+      "pillar": "C",
+      "tags": [
+        "formation RPS",
+        "QVCT",
+        "ancrage",
+        "cadres de santé",
+        "plan d'action",
+        "Occitanie"
+      ],
+      "publishedAt": "2026-09-28",
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": 0,
+        "position": 0
+      }
+    },
+    {
+      "slug": "tracer-signaux-alerte-burn-out-equipe-soignante",
+      "pillar": "C",
+      "tags": [
+        "burn-out",
+        "obligation de sécurité",
+        "traçabilité",
+        "soignants",
+        "prévention",
+        "équipes de soin"
+      ],
+      "publishedAt": "2026-09-21",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 9,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": -5,
+        "position": 0.2857142857142847
+      }
+    },
+    {
+      "slug": "cadres-de-sante-5-reflexes-formation-charge-psychique-equipe",
+      "pillar": "C",
+      "tags": [
+        "cadres de santé",
+        "management de proximité",
+        "formation",
+        "QVCT",
+        "RPS",
+        "Occitanie"
+      ],
+      "publishedAt": "2026-09-15",
+      "clicks": 0,
+      "impressions": 2,
+      "position": 8,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": -4,
+        "position": -0.33333333333333215
+      }
+    },
+    {
+      "slug": "obligation-securite-rps-service-de-soins",
+      "pillar": "C",
+      "tags": [
+        "RPS",
+        "obligation de sécurité",
+        "prévention",
+        "burn-out",
+        "QVCT",
+        "établissement de santé"
+      ],
+      "publishedAt": "2026-09-10",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 8,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": -1,
+        "impressions": -11,
+        "position": 1.7142857142857144
+      }
+    },
+    {
+      "slug": "gapp-supervision-debriefing-equipe-de-soin",
+      "pillar": "D",
+      "tags": [
+        "GAPP",
+        "analyse des pratiques",
+        "supervision",
+        "équipes de soin",
+        "Toulouse",
+        "cadres de santé"
+      ],
+      "publishedAt": "2026-09-08",
+      "clicks": 0,
+      "impressions": 4,
+      "position": 5.5,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": -4,
+        "position": 0.375
+      }
+    },
+    {
+      "slug": "reconnaitre-signes-epuisement-professionnel-soignants",
+      "pillar": "C",
+      "tags": [
+        "RPS",
+        "burnout",
+        "soignants"
+      ],
+      "publishedAt": "2026-09-01",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5.333333333333333,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": 0,
+        "impressions": -13,
+        "position": 0.14583333333333304
+      }
+    },
+    {
+      "slug": "qvct-par-ou-commencer-etablissement-sante",
+      "pillar": "C",
+      "tags": [
+        "QVCT",
+        "établissements",
+        "prévention"
+      ],
+      "publishedAt": "2026-08-25",
+      "clicks": 0,
+      "impressions": 3,
+      "position": 7,
+      "topQueries": [],
+      "diagnostics": [
+        "LOW_CTR_TOP10"
+      ],
+      "delta": {
+        "clicks": -1,
+        "impressions": -15,
+        "position": -0.11111111111111072
+      }
+    }
+  ],
+  "byPillar": [
+    {
+      "pillar": "D",
+      "articleCount": 6,
+      "clicks": 2,
+      "impressions": 110,
+      "position": 10.252403846153847
+    },
+    {
+      "pillar": "C",
+      "articleCount": 8,
+      "clicks": 0,
+      "impressions": 19,
+      "position": 8.354166666666668
+    }
+  ]
+}
